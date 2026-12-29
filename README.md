@@ -56,4 +56,4 @@ A student passes when they score at least 33 in every subject. These are example
 Python functions, Pandas DataFrames, CSV file handling, conditional statements, data validation, and calculations.
 
 ## Author
-Add your name here.
+Poonam Rathia
